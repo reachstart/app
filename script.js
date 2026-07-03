@@ -1,0 +1,1 @@
+const t=document.getElementById('code');const f=document.getElementById('view');function r(){f.srcdoc=t.value;}t.oninput=r;r();
